@@ -1,0 +1,14 @@
+#version 3.7;
+#include "includes/dungeon_textures.inc"
+#include "includes/dungeon_shapes.inc"
+#include "render_setup.inc"
+
+// One centred 128 x 128 cell, floor top at Z=0.
+box { <-64, -64, -10>, <64, 64, -0.8> texture { DngFoundation } }
+DngFloorSlab(<-62.5, -62.5, -0.8>, <62.5, 62.5, 0>, 1.5, DngFlagstone)
+
+// Three solid walls and one centred doorway, each on a cell edge.
+DngWallSegment(<0, -64, 0>, 128, 12, 96, DngLimestone)
+DngWallSegment(<64, 0, 0>, 12, 128, 96, DngLimestone)
+DngWallSegment(<-64, 0, 0>, 12, 128, 96, DngLimestone)
+DngDoorwaySegment(<0, 64, 0>, 128, 12, 96, 36, 68, DngLimestone)
