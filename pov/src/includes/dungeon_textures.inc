@@ -1,5 +1,5 @@
 // Shared weathered grey limestone materials. POV-Ray 3.7+
-// Include directly from each scene; this file has no custom includes.
+// Include directly from each scene. No custom includes.
 
 #declare DngMortar = texture {
     pigment { color rgb <0.085, 0.088, 0.095> }
